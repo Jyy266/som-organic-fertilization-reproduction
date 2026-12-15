@@ -1,0 +1,37 @@
+﻿extract_id,paper_id,doi,source_type,source_locator,treatment_code,compound_class_code,compound_class_name_en,compound_class_name_zh,unit,mean_value,sd_value,n_reported,significance_group,is_synthetic,notes
+T02_001,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,NPK,CHYDR,carbohydrates,碳水化合物,percent_tii,8.5,1.4,3,a,false,Transcribed from Table 2; mean (SD).
+T02_002,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,NPK,PHLM,phenols_and_lignin_monomers,酚类和木质素单体,percent_tii,15.8,0.8,3,a,false,Transcribed from Table 2; mean (SD).
+T02_003,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,NPK,LDIM,lignin_dimers,木质素二聚体,percent_tii,3.5,0.4,3,b,false,Transcribed from Table 2; mean (SD).
+T02_004,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,NPK,LIPID,lipids,脂类,percent_tii,7.6,0.6,3,a,false,Transcribed from Table 2; mean (SD).
+T02_005,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,NPK,ALKY,alkylaromatics,烷基芳香化合物,percent_tii,16.3,0.6,3,a,false,Transcribed from Table 2; mean (SD).
+T02_006,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,NPK,NCOMP,nitrogen_containing_compounds,含氮化合物,percent_tii,3.8,0.6,3,a,false,Transcribed from Table 2; mean (SD).
+T02_007,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,NPK,PEPTI,peptides_and_amides,肽类和非芳香酰胺,percent_tii,6.5,0.9,3,a,false,Transcribed from Table 2; mean (SD).
+T02_008,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,NPK,SUBER,suberin,木栓质,percent_tii,0.1,0.0,3,b,false,Transcribed from Table 2; mean (SD).
+T02_009,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,NPK,FATTY,free_fatty_acids,游离脂肪酸,percent_tii,0.6,0.1,3,b,false,Transcribed from Table 2; mean (SD).
+T02_010,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,SA,CHYDR,carbohydrates,碳水化合物,percent_tii,5.7,0.3,3,a,false,Transcribed from Table 2; mean (SD).
+T02_011,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,SA,PHLM,phenols_and_lignin_monomers,酚类和木质素单体,percent_tii,12.4,0.5,3,b,false,Transcribed from Table 2; mean (SD).
+T02_012,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,SA,LDIM,lignin_dimers,木质素二聚体,percent_tii,4.5,0.3,3,a,false,Transcribed from Table 2; mean (SD).
+T02_013,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,SA,LIPID,lipids,脂类,percent_tii,8.9,0.3,3,a,false,Transcribed from Table 2; mean (SD).
+T02_014,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,SA,ALKY,alkylaromatics,烷基芳香化合物,percent_tii,15.4,0.5,3,a,false,Transcribed from Table 2; mean (SD).
+T02_015,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,SA,NCOMP,nitrogen_containing_compounds,含氮化合物,percent_tii,2.5,0.1,3,a,false,Transcribed from Table 2; mean (SD).
+T02_016,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,SA,PEPTI,peptides_and_amides,肽类和非芳香酰胺,percent_tii,4.8,0.4,3,a,false,Transcribed from Table 2; mean (SD).
+T02_017,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,SA,SUBER,suberin,木栓质,percent_tii,0.3,0.1,3,a,false,Transcribed from Table 2; mean (SD).
+T02_018,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,SA,FATTY,free_fatty_acids,游离脂肪酸,percent_tii,1.2,0.2,3,a,false,Transcribed from Table 2; mean (SD).
+T02_019,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CMA,CHYDR,carbohydrates,碳水化合物,percent_tii,6.1,0.9,3,a,false,Transcribed from Table 2; mean (SD).
+T02_020,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CMA,PHLM,phenols_and_lignin_monomers,酚类和木质素单体,percent_tii,14.1,0.4,3,a,false,Transcribed from Table 2; mean (SD).
+T02_021,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CMA,LDIM,lignin_dimers,木质素二聚体,percent_tii,4.4,0.1,3,a,false,Transcribed from Table 2; mean (SD).
+T02_022,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CMA,LIPID,lipids,脂类,percent_tii,8.3,0.4,3,a,false,Transcribed from Table 2; mean (SD).
+T02_023,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CMA,ALKY,alkylaromatics,烷基芳香化合物,percent_tii,15.5,0.7,3,b,false,Transcribed from Table 2; mean (SD).
+T02_024,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CMA,NCOMP,nitrogen_containing_compounds,含氮化合物,percent_tii,2.6,0.6,3,a,false,Transcribed from Table 2; mean (SD).
+T02_025,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CMA,PEPTI,peptides_and_amides,肽类和非芳香酰胺,percent_tii,5.1,0.4,3,a,false,Transcribed from Table 2; mean (SD).
+T02_026,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CMA,SUBER,suberin,木栓质,percent_tii,0.2,0.0,3,b,false,Transcribed from Table 2; mean (SD).
+T02_027,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CMA,FATTY,free_fatty_acids,游离脂肪酸,percent_tii,1.1,0.2,3,b,false,Transcribed from Table 2; mean (SD).
+T02_028,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CHA,CHYDR,carbohydrates,碳水化合物,percent_tii,3.6,0.2,3,NA,false,Transcribed from Table 2; mean (SD). No superscript letter is printed for CHA in the source table.
+T02_029,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CHA,PHLM,phenols_and_lignin_monomers,酚类和木质素单体,percent_tii,11.5,0.2,3,NA,false,Transcribed from Table 2; mean (SD). No superscript letter is printed for CHA in the source table.
+T02_030,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CHA,LDIM,lignin_dimers,木质素二聚体,percent_tii,4.4,0.2,3,NA,false,Transcribed from Table 2; mean (SD). No superscript letter is printed for CHA in the source table.
+T02_031,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CHA,LIPID,lipids,脂类,percent_tii,9.4,0.1,3,NA,false,Transcribed from Table 2; mean (SD). No superscript letter is printed for CHA in the source table.
+T02_032,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CHA,ALKY,alkylaromatics,烷基芳香化合物,percent_tii,13.5,0.7,3,NA,false,Transcribed from Table 2; mean (SD). No superscript letter is printed for CHA in the source table.
+T02_033,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CHA,NCOMP,nitrogen_containing_compounds,含氮化合物,percent_tii,1.7,0.1,3,NA,false,Transcribed from Table 2; mean (SD). No superscript letter is printed for CHA in the source table.
+T02_034,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CHA,PEPTI,peptides_and_amides,肽类和非芳香酰胺,percent_tii,3.6,0.2,3,NA,false,Transcribed from Table 2; mean (SD). No superscript letter is printed for CHA in the source table.
+T02_035,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CHA,SUBER,suberin,木栓质,percent_tii,0.5,0.1,3,NA,false,Transcribed from Table 2; mean (SD). No superscript letter is printed for CHA in the source table.
+T02_036,MAGID_2025_STILL_106661,10.1016/j.still.2025.106661,reported_table,Table 2,CHA,FATTY,free_fatty_acids,游离脂肪酸,percent_tii,2.5,0.2,3,NA,false,Transcribed from Table 2; mean (SD). No superscript letter is printed for CHA in the source table.

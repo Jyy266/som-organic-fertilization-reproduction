@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Reproduce"
+  short_description: "自动执行 Magid 2025 SOM 复现、统计和校验"
+  default_prompt: "Use $paper-reproduce to run and validate the complete Magid et al. (2025) SOM reproduction workflow."

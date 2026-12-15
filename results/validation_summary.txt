@@ -1,0 +1,11 @@
+﻿Validation passed.
+Table 2 records: 36
+Table 2 original mean/SD/significance match: 36/36
+Simulation mean/SD match original Table 2: 36/36
+Figure 2 curve points: 1772
+Simulation rows: 204
+Statistical result rows: 54
+Comparison rows: 54
+Dictionary rows: 141
+Site local links checked: 17
+GitHub Pages index.html: generated and valid
